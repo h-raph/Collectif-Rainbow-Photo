@@ -1,0 +1,130 @@
+header{
+    width: 100%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 25px;
+    font-weight: bold;
+    box-shadow: 0px 12px 15px #F9FF7B;
+    position: fixed;
+    top: 0;
+}
+
+body{
+    background: url(../images/urban.jpg) no-repeat center fixed;
+    background-size: cover;
+}
+
+.container nav{
+    background-color: white;
+    width: 200px;
+    position: fixed;
+    left: 30px;
+    top: 100px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 10px 5px 5px #52E28C;
+}
+
+.container li{
+    list-style: none;
+    padding: 15px 10px;
+    font-weight: 600;
+    border-radius: 10px;
+}
+
+.container li:hover{
+    background-color: #BC3EFF;
+    color: white;
+}
+
+.container h1 span::first-letter{
+    color: #BC3EFF;
+    text-transform: uppercase;
+    font-size: 40px;
+}
+
+.container h1 span:hover::first-letter{
+    color: #FF5050;
+}
+
+.container article p::first-letter{
+    color: #FF5050;
+    font-weight: bold;
+    font-size: 20px;
+}
+.container article p:hover:nth-child(odd) {
+    background-color: #666EFF;
+    color: white;
+}
+
+.container article p:hover:nth-child(even) {
+    background-color: #FFBF4D;
+    color: black;
+}
+
+.container article p:nth-child(4){
+    background-color: #BC3EFF;
+    border-left: 10px solid #F9FF7B;
+    color: white;
+}
+
+.container main button{
+    background-color: #BC3EFF;
+    border: none;
+    color: white;
+    border-radius: 50px;
+    padding: 10px 25px;
+    font-size: 17px;
+}
+
+.container main button:hover{
+    background-color: #52E28C;
+    transition: 0.5s;
+}
+
+.container .auteur{
+    position: fixed;
+    top: 100px;
+    right: 40px;
+    padding-right: 150px;
+}
+
+footer{
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background-color: #BC3EFF;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+footer::before{
+    background-image: url(../images/rocket.svg);
+    background-size: contain;
+    position: absolute;
+    content: '';
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 50%;
+    left: 50px;
+}
+
+footer::after{
+    background-image: url(../images/computer.svg);
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    content: '';
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 50%;
+    right: 50px;
+}

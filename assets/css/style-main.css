@@ -1,0 +1,158 @@
+header nav a {
+    color: white;
+}
+
+header:hover {
+    background: rgb(0, 0, 0, 0.75);
+}
+
+header nav a:hover {
+    background-color: #BC3EFF;
+    color: black;
+}
+
+#intro {
+    background: url(../images/urban.jpg) center center no-repeat fixed;
+    background-size: cover;
+}
+
+#intro h1 {
+    color: white;
+    text-shadow: 5px 5px 20px rgba(0, 0, 0, 0.8);
+}
+
+#intro h1 span:nth-child(1) {
+    color: #666EFF;
+}
+
+#intro h1 span:nth-child(2) {
+    color: #52E28C;
+}
+
+#intro h1 span:nth-child(3) {
+    color: #F9FF7B;
+}
+
+#intro h1 span:nth-child(4) {
+    color: #FFBF4D;
+}
+
+#intro h1 span:nth-child(5) {
+    color: #FF5050;
+}
+
+#intro p {
+    color: white;
+    font-size: 20px;
+    text-shadow: 5px 5px 20px rgba(0, 0, 0, 0.8);
+}
+
+#team {
+    background-color: black;
+    color: white;
+}
+
+#team h2 {
+    color: inherit;
+    opacity: 30%;
+}
+
+#team figure {
+    background-color: #BC3EFF;
+}
+
+#team img:hover {
+    filter: sepia(0.5) saturate(4) hue-rotate(252deg) brightness(1);
+}
+
+#portraits .img-wrapper {
+    background: url(../images/portrait.jpg) no-repeat fixed;
+    background-size: contain;
+}
+
+#portraits .wrapper {
+    font-weight: bolder;
+    line-height: 18px;
+}
+
+#outdoor .wrapper {
+    background-color: black;
+    color: white;
+}
+
+.button {
+    display: inline-block;
+    margin: 20px auto;
+    padding: 10px;
+    font-size: 10px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button-white:hover {
+    background: #BC3EFF;
+    border: #BC3EFF;
+    color: white;
+}
+
+.button-black:hover {
+    background: white;
+    border: white;
+    color: black;
+}
+
+#outdoor .img-wrapper {
+    background: url(../images/outdoor.jpg) no-repeat fixed;
+    background-size: cover;
+}
+
+#contact .img-wrapper {
+    background: url(../images/contact.jpg) no-repeat fixed;
+    background-size: contain;
+}
+
+#contact h2 {
+    font-weight: bolder;
+}
+
+#contact p {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+#contact label {
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+#contact .checkbox-wrapper label {
+    font-weight: bold;
+}
+
+#contact .field {
+    width: 100%;
+    display: block;
+    border: none;
+    padding: 10px 0;
+    margin: 20px 0;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+#contact .field:hover {
+    border-color: #BC3EFF;
+    background: #f0f0f0;
+}
+
+#contact .field:valid {
+    border-color: #52E28C;
+}
+
+footer {
+    width: 100%;
+    background: #BC3EFF;
+    color: black;
+    padding: 20px;
+    text-align: center;
+    font-weight: 700px;
+}
